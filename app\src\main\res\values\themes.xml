@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.RokidStyleGovee" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
