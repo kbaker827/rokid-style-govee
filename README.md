@@ -1,5 +1,7 @@
 # Rokid Style Govee
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Voice-controlled Govee light control for Rokid AI Glasses Style.
 
 This Android/Kotlin port adapts the original Rokid Govee iOS companion into an audio-first standalone app. It polls the Govee OpenAPI, listens for light commands, sends device control calls, and speaks confirmations.
